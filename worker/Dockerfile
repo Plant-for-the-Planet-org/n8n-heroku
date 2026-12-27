@@ -1,4 +1,4 @@
-FROM n8nio/n8n:2.50.20
+FROM n8nio/n8n:latest
 
 USER root
 
